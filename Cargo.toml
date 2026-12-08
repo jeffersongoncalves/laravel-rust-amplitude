@@ -1,0 +1,22 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-amplitude"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Amplitude browser SDK for Laravel for Rust, configured from the database"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-amplitude"
+keywords = ["laravel", "amplitude", "analytics", "settings"]
+
+[lib]
+name = "laravel_rust_amplitude"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+jeffersongoncalves-laravel-rust-settings = { version = "0.1.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
