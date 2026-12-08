@@ -2,6 +2,10 @@
 
 # Laravel Rust Amplitude
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-amplitude?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-amplitude/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-amplitude/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-amplitude/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-amplitude?style=flat-square)](LICENSE.md)
+
 [Amplitude browser SDK](https://amplitude.com) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-amplitude](https://github.com/jeffersongoncalves/laravel-amplitude). The settings live in the same `settings` rows (group `amplitude`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
